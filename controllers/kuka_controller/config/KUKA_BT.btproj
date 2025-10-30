@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root BTCPP_format="4" project_name="Project">
+    <include path="kuka_bt.xml"/>
+    <!-- Description of Node Models (used by Groot) -->
+    <TreeNodesModel>
+        <Action ID="GoToPosition" editable="true">
+            <input_port name="target_pos">"Target Position in (m,m, rad)</input_port>
+            <input_port name="tolerance" default="0.02">"Tolerance position reach robot"</input_port>
+        </Action>
+        <Action ID="PickUpCube" editable="true"/>
+        <Action ID="PlaceCube" editable="true"/>
+    </TreeNodesModel>
+</root>

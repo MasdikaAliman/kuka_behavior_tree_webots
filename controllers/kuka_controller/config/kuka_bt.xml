@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root BTCPP_format="4">
+  <BehaviorTree ID="kuka_bt">
+    <Repeat num_cycles="1">
+      <Sequence>
+        <GoToPosition target_pos="-1.5,0,3.14"
+                      tolerance="0.02"/>
+        <PickUpCube/>
+        <PlaceCube/>
+        <GoToPosition target_pos="1.5,0,0"
+                      tolerance="0.02"/>
+        <PickUpCube/>
+        <PlaceCube/>
+        <GoToPosition target_pos="0,-2.15,0"
+                      tolerance="0.02"/>
+      </Sequence>
+    </Repeat>
+  </BehaviorTree>
+
+  <!-- Description of Node Models (used by Groot) -->
+  <TreeNodesModel>
+    <Action ID="GoToPosition"
+            editable="true">
+      <input_port name="target_pos">"Target Position in (m,m, rad)</input_port>
+      <input_port name="tolerance"
+                  default="0.02">"Tolerance position reach robot"</input_port>
+    </Action>
+    <Action ID="PickUpCube"
+            editable="true"/>
+    <Action ID="PlaceCube"
+            editable="true"/>
+  </TreeNodesModel>
+
+</root>
